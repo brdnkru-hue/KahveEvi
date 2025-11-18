@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222;
+    padding: 15px 30px;
+}
+header .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+header nav a:hover {
+    color: #f0a500;
+}
+
+/* Hero */
+.hero {
+    background-color: #f4f4f4;
+    padding: 100px 20px;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.btn {
+    padding: 10px 25px;
+    background-color: #f0a500;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Bölümler */
+.about, .services-page, .references-page, .contact-page {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Hizmetler ve Referans Kartları */
+.service-category, .service-card, .reference-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.service-category:hover, .service-card:hover, .reference-card:hover {
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+.service-category h2, .service-card h3, .reference-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
